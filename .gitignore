@@ -1,0 +1,10 @@
+*.xcodeproj/
+.build/
+.swiftpm/
+DerivedData/
+build/
+*.ipa
+*.p12
+*.mobileprovision
+*.p8
+.DS_Store
