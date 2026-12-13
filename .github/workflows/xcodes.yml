@@ -1,0 +1,10 @@
+name: List Xcode versions
+on: workflow_dispatch
+jobs:
+  list:
+    strategy:
+      matrix:
+        os: [macos-latest, macos-26]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - run: sw_vers -productVersion; ls -d /Applications/Xcode*.app; xcodebuild -version
