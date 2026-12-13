@@ -25,4 +25,5 @@ targets:
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ENABLE_PREVIEWS: NO
         CODE_SIGN_STYLE: Manual
+        DEVELOPMENT_TEAM: A68BP2ZJQK
     scheme: {}
